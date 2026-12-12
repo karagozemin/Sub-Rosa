@@ -18,6 +18,8 @@ canonical receipt for an application-controlled decision.
   <a href="./docs/WEBSITE_ECOSYSTEM_AUDIT_2026-11-07.md">Integration evidence</a>
 </p>
 
+- **Stellar Community Fund #46 Winner — $39,000 (Open Track)** — [Sub Rosa](https://github.com/karagozemin/Sub-Rosa)
+
 Sub Rosa is already shipped as a Soroban protocol, four public npm packages,
 permissionless keeper, hosted pilots, active Core v2 Testnet and Mainnet
 deployments, and independently visible ecosystem integrations. It is not a
