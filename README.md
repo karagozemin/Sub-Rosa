@@ -157,16 +157,16 @@ public key and wallet signing callbacks rather than a secret.
 
 ## Adoption & Developer Distribution
 
-Public package versions and npm download counts were rechecked on **November 8,
+Public package versions and npm download counts were rechecked on **December 13,
 2026**:
 
-| Package | Current version | npm-reported downloads through 2026-11-08 |
+| Package | Current version | npm-reported downloads through 2026-12-13 |
 | --- | ---: | ---: |
-| [`@sub-rosa/sdk`](https://www.npmjs.com/package/@sub-rosa/sdk) | `0.3.2` | [1,303](https://api.npmjs.org/downloads/point/2025-05-08:2026-11-08/%40sub-rosa%2Fsdk) |
-| [`@sub-rosa/tlock`](https://www.npmjs.com/package/@sub-rosa/tlock) | `0.3.0` | [769](https://api.npmjs.org/downloads/point/2025-05-08:2026-11-08/%40sub-rosa%2Ftlock) |
-| [`@sub-rosa/round-bindings`](https://www.npmjs.com/package/@sub-rosa/round-bindings) | `0.3.0` | [612](https://api.npmjs.org/downloads/point/2025-05-08:2026-11-08/%40sub-rosa%2Fround-bindings) |
-| [`@sub-rosa/pollar-adapter`](https://www.npmjs.com/package/@sub-rosa/pollar-adapter) | `0.1.0` | [187](https://api.npmjs.org/downloads/point/2025-05-08:2026-11-08/%40sub-rosa%2Fpollar-adapter) |
-| **Combined** | — | **2,871** |
+| [`@sub-rosa/sdk`](https://www.npmjs.com/package/@sub-rosa/sdk) | `0.3.2` | [1,446](https://api.npmjs.org/downloads/point/2025-06-13:2026-12-13/%40sub-rosa%2Fsdk) |
+| [`@sub-rosa/tlock`](https://www.npmjs.com/package/@sub-rosa/tlock) | `0.3.0` | [901](https://api.npmjs.org/downloads/point/2025-06-13:2026-12-13/%40sub-rosa%2Ftlock) |
+| [`@sub-rosa/round-bindings`](https://www.npmjs.com/package/@sub-rosa/round-bindings) | `0.3.0` | [695](https://api.npmjs.org/downloads/point/2025-06-13:2026-12-13/%40sub-rosa%2Fround-bindings) |
+| [`@sub-rosa/pollar-adapter`](https://www.npmjs.com/package/@sub-rosa/pollar-adapter) | `0.1.0` | [314](https://api.npmjs.org/downloads/point/2025-06-13:2026-12-13/%40sub-rosa%2Fpollar-adapter) |
+| **Combined** | — | **3,356** |
 
 npm downloads include automated installs and transitive dependencies; they are
 not unique developers, users, rounds, or economic volume. Likewise, a merged
