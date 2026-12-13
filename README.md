@@ -281,6 +281,28 @@ Partner-owned repositories and external contributors remain credited by their
 own commits and links; the project does not imply a larger internal engineering
 team.
 
+### Open-source maintenance
+
+Maintaining Sub Rosa is ongoing infrastructure work, not only feature
+development. The public maintenance surface includes:
+
+- reviewing protocol, SDK, keeper, wallet, documentation, and integration
+  changes while preserving security and compatibility boundaries;
+- publishing and supporting four npm packages plus generated contract bindings;
+- tracking Stellar, Soroban, Drand, wallet, and dependency changes through
+  reproducible CI and release checks;
+- triaging issues, reviewing focused pull requests, and helping external teams
+  reproduce integrations without private infrastructure; and
+- maintaining deployment evidence, threat models, operational guidance, and
+  honest distinctions between demos, Testnet pilots, and production use.
+
+High-impact contributions currently include adversarial contract tests,
+ledger-backed receipt provenance, keeper observability and recovery, wallet
+compatibility, documentation, and independently reproducible integrations. The
+[public roadmap](./docs/PLATFORM_PLAN.md), [quality gates](./docs/CI.md), and
+[security boundaries](./docs/THREAT_MODEL.md) define the current work rather
+than an unsupported claim of completion.
+
 ## Repository Layout
 
 ```text
